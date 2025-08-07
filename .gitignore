@@ -1,0 +1,23 @@
+# === Terraform State & Configuration ===
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+*.tfplan
+
+# === Crash Logs ===
+crash.log
+
+# === Lambda Artifacts ===
+*.zip
+
+# === OS/System Files ===
+.DS_Store
+Thumbs.db
+
+# === Other ===
+# Exclude IDE/project settings if needed
+# .vscode/
+# .idea/
